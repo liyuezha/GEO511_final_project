@@ -11,7 +11,7 @@
     "href": "index.html#study-case",
     "title": "A Visualization for how different wind condition inputs affect wildfire simulations",
     "section": "Study case",
-    "text": "Study case\n2018 Camp Fire\nThe study focuses on the 2018 Camp Fire area in Butte County, California, in the Sierra Nevada foothills.\n\n\nterra 1.9.50\n\n\nLinking to GEOS 3.14.1, GDAL 3.12.1, PROJ 9.7.1; sf_use_s2() is TRUE\n\n\n\n\n\nTerrain context around the Landsat-derived reference boundary and Jarbo Gap RAWS (JBGC1). The inset locates the study area in California."
+    "text": "Study case\n2018 Camp Fire\nThe study focuses on the 2018 Camp Fire area in Butte County, California, in the Sierra Nevada foothills.\n\n\n\n\n\n\n\n\n\n\n\nTerrain context around the Landsat-derived reference boundary and Jarbo Gap RAWS (JBGC1). The inset locates the study area in California."
   },
   {
     "objectID": "index.html#data",
