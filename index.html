@@ -159,6 +159,11 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="materials-and-methods" class="level1">
 <h1>Materials and methods</h1>
+<section id="study-case" class="level2">
+<h2 class="anchored" data-anchor-id="study-case">Study case</h2>
+<p><strong>2018 Camp Fire</strong></p>
+<p>The study focuses on the 2018 Camp Fire area in Butte County, California, in the Sierra Nevada foothills.</p>
+</section>
 <section id="data" class="level2">
 <h2 class="anchored" data-anchor-id="data">Data</h2>
 <p><strong>Wind data</strong></p>
@@ -174,7 +179,7 @@ ul.task-list li input[type="checkbox"] {
 <li><p><em>Satellite-derived reference perimeter.</em> I delineated a reference fire perimeter from Landsat 8 Operational Land Imager (OLI) Band 7 (shortwave infrared 2, SWIR2) reflectance imagery and used it to evaluate the simulated fire spread. <a href="https://earthexplorer.usgs.gov/">USGS EarthExplorer</a></p></li>
 </ul>
 <p><strong>Terrain</strong></p>
-<p>The 3D surface uses <code>US_ELEV2020</code>, the first band of the supplied eight-band landscape file download from FlamMap 6. LANDFIRE elevation values are in metres above mean sea level. The visualization resamples elevation to 90 m and applies 2.5 times vertical exaggeration. Terrain colours represent elevation. <a href="https://landfire.gov/topographic/elevation">LANDFIRE elevation documentation</a></p>
+<p>Elevation provides the terrain context for comparing wind inputs and simulated fire spread. The 3D surface uses <code>US_ELEV2020</code>, the first band of the supplied eight-band landscape file download from FlamMap 6. LANDFIRE elevation values are in metres above mean sea level. The visualization resamples elevation to 90 m and applies 2.5 times vertical exaggeration. Terrain colours represent elevation. <a href="https://landfire.gov/topographic/elevation">LANDFIRE elevation documentation</a></p>
 </section>
 <section id="wind-particle-visualization" class="level2">
 <h2 class="anchored" data-anchor-id="wind-particle-visualization">Wind particle visualization</h2>
@@ -227,6 +232,7 @@ Figure&nbsp;2: FARSITE fire simulations under station, HRRR, and downscaled wind
 <p>The three fire simulations develop distinct spatial patterns over their common morning time window.</p>
 <p>The visualizations support the hypothesis that changing the representation of wind can alter simulated fire patterns. Assessing which scenario best reproduces the observed fire requires the Landsat acquisition time to be aligned with the simulation outputs and spatial agreement to be measured. The next evaluation can compare area overlap, missed burned area, and simulated burning outside the observed perimeter.</p>
 <p>The framework can be extended to examine sensitivity to wind timing, downscaling choices, and other simulation inputs. Keeping the display settings consistent will allow those comparisons to build on the same visual basis.</p>
+<p>!(data/comparision.png)</p>
 </section>
 <section id="references" class="level1">
 <h1>References</h1>

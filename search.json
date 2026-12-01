@@ -7,46 +7,18 @@
     "text": "Wind is a key input in wildfire simulations, which influences both the direction and rate of fire spread. Maintain other inputs the same, different representation of wind can produce different simulated fire patterns. Visualizing these differences can help explain how sensitive a wildfire simulation is to its wind inputs.\nThis project uses the 2018 Camp Fire in California as a case study. The fire began on November 8, 2018, in Butte County, and its documented progression provides a reference for comparing simulations (NIST, 2021). The analysis focuses on a question: How does simulated fire spread change under different wind-input scenarios?\nI compare three wind-input scenarios: a spatially uniform wind field based on average wind field from a single weather station, a High-Resolution Rapid Refresh (HRRR) wind field, and a fine wind field downscaled from HRRR. The analysis focuses on how closely the simulated burned area in each scenario matches the observed burned area of the 2018 Camp Fire in both size and location.\nI expect different wind inputs to produce differences in both the shape and size of the simulated burned area. This project maps where the scenarios differ and how those differences affect their agreement with the observed fire."
   },
   {
+    "objectID": "index.html#study-case",
+    "href": "index.html#study-case",
+    "title": "A Visualization for how different wind condition inputs affect wildfire simulations",
+    "section": "Study case",
+    "text": "Study case\n2018 Camp Fire\nThe study focuses on the 2018 Camp Fire area in Butte County, California, in the Sierra Nevada foothills."
+  },
+  {
     "objectID": "index.html#data",
     "href": "index.html#data",
     "title": "A Visualization for how different wind condition inputs affect wildfire simulations",
     "section": "Data",
-    "text": "Data\nWind data\nThis project used three types of wind data:\n\nStation observations. In situ wind measurements were recorded at the Jarbo Gap Remote Automated Weather Station (RAWS; station ID JBGC1). MesoWest station data\nHRRR Product. I used wind fields from NOAA’s High-Resolution Rapid Refresh (HRRR) model on a 3 km grid at 15-minute intervals. NOAA HRRR data archive\nDownscaled wind fields. I used a machine-learning model to generate wind fields on a 90 m grid.\n\nWildfire simulations and reference perimeter\n\nWildfire simulations. I used the Fire Area Simulator (FARSITE) to simulate wildfire spread. USDA Forest Service FARSITE documentation\nSatellite-derived reference perimeter. I delineated a reference fire perimeter from Landsat 8 Operational Land Imager (OLI) Band 7 (shortwave infrared 2, SWIR2) reflectance imagery and used it to evaluate the simulated fire spread. USGS EarthExplorer\n\nTerrain\nThe 3D surface uses US_ELEV2020, the first band of the supplied eight-band landscape file download from FlamMap 6. LANDFIRE elevation values are in metres above mean sea level. The visualization resamples elevation to 90 m and applies 2.5 times vertical exaggeration. Terrain colours represent elevation. LANDFIRE elevation documentation"
-  },
-  {
-    "objectID": "index.html#results",
-    "href": "index.html#results",
-    "title": "A Visualization for how different wind condition inputs affect wildfire simulations",
-    "section": "Results",
-    "text": "Results"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Author",
-    "section": "",
-    "text": "Author Information: Liyuezha@buffalo.edu\n\n1 + 1\n\n[1] 2"
-  },
-  {
-    "objectID": "data/Readme.html",
-    "href": "data/Readme.html",
-    "title": "Data Folder",
-    "section": "",
-    "text": "Data Folder\nPlace any data needed by your analysis in this folder. Please do not store large files here. Then read in any data using the ‘data’ path. For example, read_csv(\"data/data.csv\")."
-  },
-  {
-    "objectID": "index.html#wind-processing-and-particle-visualization",
-    "href": "index.html#wind-processing-and-particle-visualization",
-    "title": "A Visualization for how different wind condition inputs affect wildfire simulations",
-    "section": "Wind processing and particle visualization",
-    "text": "Wind processing and particle visualization\nWind speeds are converted to metres per second. Meteorological direction is converted to eastward and northward components using\n\\[\nu=-s\\sin(\\theta), \\qquad v=-s\\cos(\\theta),\n\\]\nwhere \\(s\\) is wind speed and \\(\\theta\\) is the direction from which the wind originates.\nThe particle visualization uses leaflet-velocity. leaflet-velocity documentation"
-  },
-  {
-    "objectID": "index.html#fire-perimeter-processing-and-3d-rendering",
-    "href": "index.html#fire-perimeter-processing-and-3d-rendering",
-    "title": "A Visualization for how different wind condition inputs affect wildfire simulations",
-    "section": "Fire-perimeter processing and 3D rendering",
-    "text": "Fire-perimeter processing and 3D rendering\nAt each displayed time, expanding-fire polygons are rasterized and unburned-enclave polygons are removed. Red represents the simulated burned footprint. Orange represents cells added since the preceding displayed frame.\nAll three scenes use the same terrain extent, elevation matrix, camera, lighting, and vertical exaggeration. The animation uses exact times shared by the three simulations, from 06:05 to 10:40 PST. It samples every third common five-minute output, includes the final common time, and holds the final frame for two seconds.\nThe surfaces and overlays are rendered with rayshader. rayshader documentation"
+    "text": "Data\nWind data\nThis project used three types of wind data:\n\nStation observations. In situ wind measurements were recorded at the Jarbo Gap Remote Automated Weather Station (RAWS; station ID JBGC1). MesoWest station data\nHRRR Product. I used wind fields from NOAA’s High-Resolution Rapid Refresh (HRRR) model on a 3 km grid at 15-minute intervals. NOAA HRRR data archive\nDownscaled wind fields. I used a machine-learning model to generate wind fields on a 90 m grid.\n\nWildfire simulations and reference perimeter\n\nWildfire simulations. I used the Fire Area Simulator (FARSITE) to simulate wildfire spread. USDA Forest Service FARSITE documentation\nSatellite-derived reference perimeter. I delineated a reference fire perimeter from Landsat 8 Operational Land Imager (OLI) Band 7 (shortwave infrared 2, SWIR2) reflectance imagery and used it to evaluate the simulated fire spread. USGS EarthExplorer\n\nTerrain\nElevation provides the terrain context for comparing wind inputs and simulated fire spread. The 3D surface uses US_ELEV2020, the first band of the supplied eight-band landscape file download from FlamMap 6. LANDFIRE elevation values are in metres above mean sea level. The visualization resamples elevation to 90 m and applies 2.5 times vertical exaggeration. Terrain colours represent elevation. LANDFIRE elevation documentation"
   },
   {
     "objectID": "index.html#wind-particle-visualization",
